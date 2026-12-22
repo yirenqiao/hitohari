@@ -116,7 +116,7 @@ export class Story {
     sim.setSoft(this.soft);
 
     // --- stones
-    const wave = P > 3.62 && P < 4.62 ? "fall" : P > 5.72 && P < 6.6 && !this.queue.length ? "hold" : "";
+    const wave = P > 3.62 && P < 4.62 ? "fall" : P > 5.6 && P < 6.6 && !this.queue.length ? "hold" : "";
     if (wave !== this.wave) { this.wave = wave; this.dropped = 0; this.dropAt = t + 0.15; if (!wave) for (const s of sim.stones) { if (P > 6) { s.lift = true; s.vy = 2.2 + Math.random(); } else s.through = true; } else sim.stones = sim.stones.filter((s) => s.through); }
     if (wave && t > this.dropAt && this.dropped < this.risks.length) {
       const k = this.risks[this.dropped++], [u, v] = cellOf(k.at), [x, z] = toWorld(u + 0.5, v + 0.5);
@@ -140,7 +140,7 @@ export class Story {
       const [x, z] = toWorld(to[0], to[1]), l = Math.hypot(to[2], to[3]) || 1, y = sim.height(x, z), kk = 1 - Math.exp(-dt * (front >= 0 && P < 2 ? 14 : 22));
       const far = Math.hypot(nd.x - x, nd.z - z); if (nd.on < 0.02) { nd.x = x - 0.4; nd.y = y + 0.5; nd.z = z + 0.2; }
       nd.x += (x - nd.x) * kk; nd.z += (z - nd.z) * kk; nd.y += (y + 0.012 + Math.min(0.12, far * 0.5) + Math.abs(Math.sin(t * 16)) * 0.02 - nd.y) * kk; nd.dx += (to[2] / l - nd.dx) * kk * 0.5; nd.dz += (to[3] / l - nd.dz) * kk * 0.5; nd.on += (1 - nd.on) * Math.min(1, dt * 6); nd.anchor = [x, y, z];
-    } else if (nd.on > 0) { nd.on = Math.max(0, nd.on - dt * 1.4); nd.y += dt * 1.6; nd.x += dt * 0.7; }
+    } else if (nd.on > 0) { nd.on = Math.max(0, nd.on - dt * (cam[4] < 1.6 ? 6 : 1.4)); nd.y += dt * 1.6; nd.x += dt * 0.7; }
     if (nd.on > 0.01) {
       const m = Math.hypot(nd.dx, nd.dz) || 1, dx = nd.dx / m, dz = nd.dz / m, len = CELL * 1.15, up = 0.5, tip = [nd.x + dx * 0.03, nd.y - 0.012, nd.z + dz * 0.03], tail = [nd.x - dx * len * 0.86, nd.y + len * up, nd.z - dz * len * 0.86], pts = [];
       for (let i = 0; i <= 10; i++) pts.push(tip.map((v, k) => mix(v, tail[k], i / 10)));

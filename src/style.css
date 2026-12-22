@@ -33,7 +33,7 @@ label.lnk{display:inline-block;position:relative}label.lnk input{position:absolu
 .stage{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;background:linear-gradient(#e2eef1,#b9d0d8)}
 .stage canvas{display:block;width:100%;height:100%}.stage canvas.hot{cursor:pointer}
 .steps{position:relative;margin-top:-100vh;margin-top:-100lvh;pointer-events:none}
-.step{position:relative;height:170vh;padding:0 clamp(1rem,3vw,2.2rem)}
+.step{position:relative;height:170vh;padding:0 clamp(1rem,3vw,2.2rem) 2.5rem}
 .step.cover{height:150vh}.step[data-step="2"]{height:150vh}.step[data-step="3"]{height:200vh}.step[data-step="4"]{height:190vh}.step[data-step="5"]{height:210vh}.step[data-step="7"]{height:190vh}
 .tag{position:sticky;pointer-events:auto;width:min(27rem,100%);background:var(--white);padding:1.35rem 1.5rem 1.4rem 1.9rem;border-radius:var(--r);box-shadow:0 1px 0 rgba(18,33,61,.18),0 14px 34px -14px rgba(18,33,61,.45);top:calc(100vh - var(--h,20rem) - 1.6rem);top:calc(100svh - var(--h,20rem) - 1.6rem)}
 .tag::before{content:"";position:absolute;left:.72rem;top:.9rem;bottom:.9rem;border-left:2.5px dashed var(--kon)}
