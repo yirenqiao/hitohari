@@ -47,7 +47,7 @@ Node.js 20 or newer. There is nothing to install: the project has no dependencie
 - It does not decide whether a company complies.
 - The old-to-new table for ISO/IEC 27017 follows a published comparison. Check it against Annex A of the standard.
 
-I used generative AI to write the code and to check the text. I decided what to build, for whom, and what to leave out.
+I used generative AI for the design, the code and the text. I chose the subject and the reader, and I checked the result.
 
 ## 日本語
 
@@ -60,7 +60,7 @@ I used generative AI to write the code and to check the text. I decided what to 
 - **証跡**：記録どうしが指紋（SHA-256）でつながっていて、過去の書き換えを見つけられます。
 - **審査の日**：審査員のように五つの管理策を引いて練習し、審査に渡す一式を書き出します。
 
-データはブラウザーの外へ出ません。会社、人、証跡はすべて架空のものです。約束の文は規格の本文ではなく、自分の言葉で書きました。コードの作成と文章の確認に、生成AIを使っています。
+データはブラウザーの外へ出ません。会社、人、証跡はすべて架空のものです。約束の文は規格の本文ではなく、自分の言葉で書きました。設計、コード、文章に、生成AIを使っています。
 
 ## Sources
 
