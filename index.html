@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Hitohari: an evidence desk for ISO 27001</title>
+<meta name="description" content="A working evidence desk for ISO/IEC 27001. It shows who to ask today, writes the message, and keeps a record nobody can quietly change.">
+<meta property="og:title" content="Hitohari: an evidence desk for ISO 27001">
+<meta property="og:description" content="The audit takes a few days. The promises take all year.">
+<meta property="og:image" content="cover.jpg">
+<meta name="theme-color" content="#dbe8ec">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/murecho-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="src/style.css">
+<script type="module" src="src/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#desk" data-t="skip">Skip to the desk</a>
+<nav class="bar" aria-label="Page">
+  <span class="links"><a href="#top" data-t="top">Top</a>
+  <a href="#desk" data-t="desk">Desk</a>
+  <a href="#about" data-t="about">About</a></span>
+  <span class="langs"><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="ja" lang="ja">日本語</button></span>
+</nav>
+
+<main>
+<div class="story" id="top">
+  <div class="stage"><canvas id="cloth" aria-hidden="true"></canvas><div id="stones" aria-hidden="true"></div><div id="tip" class="tip" hidden></div></div>
+  <div class="steps">
+    <section class="step cover" data-step="0"><div class="tag wide">
+      <p class="for" id="for" hidden></p>
+      <p class="role"><span data-t="c.role">Corporate IT &amp; Security Specialist</span><b>QIAO YIREN</b></p>
+      <h1 data-t="c.h">The audit takes a few days. The promises take all year.</h1>
+      <p data-t="c.p">A working evidence desk for ISO/IEC 27001. It shows who to ask today, writes the message, and keeps a record nobody can quietly change.</p>
+      <p class="acts"><a class="btn" href="#desk" data-t="c.open">Open the desk</a><a class="lnk" href="#s1" data-t="c.scroll">See why it matters</a></p>
+      <p class="nogl" id="nogl" data-t="nogl" hidden></p>
+    </div></section>
+    <section class="step" data-step="1" id="s1"><div class="tag"><h2 data-t="s1.h"></h2><p data-t="s1.p"></p><ul class="themes" id="themes"></ul></div></section>
+    <section class="step" data-step="2"><div class="tag"><h2 data-t="s2.h"></h2><p class="quote" id="one"></p><p id="onep"></p></div></section>
+    <section class="step" data-step="3"><div class="tag"><h2 data-t="s3.h"></h2><p class="day"><b id="day"></b><span id="dayn"></span></p><p data-t="s3.p"></p></div></section>
+    <section class="step" data-step="4"><div class="tag"><h2 data-t="s4.h"></h2><p data-t="s4.p"></p></div></section>
+    <section class="step" data-step="5"><div class="tag"><h2 data-t="s5.h"></h2><p class="note" id="note"></p><p data-t="s5.p"></p><p class="count" id="mended"></p></div></section>
+    <section class="step" data-step="6"><div class="tag"><h2 data-t="s6.h"></h2><p data-t="s6.p"></p></div></section>
+    <section class="step" data-step="7"><div class="tag"><h2 data-t="s7.h"></h2><p data-t="s7.p"></p><ul class="legend" id="legend7"></ul><p class="acts"><a class="btn" href="#desk" data-t="c.open"></a></p></div></section>
+  </div>
+</div>
+
+<div class="desk" id="desk" tabindex="-1">
+  <header class="deskhead">
+    <div><h2 data-t="d.h">The desk</h2><p id="company"></p></div>
+    <div class="tools"><button type="button" class="lnk" id="save" data-t="d.save"></button><label class="lnk"><span data-t="d.load"></span><input type="file" id="load" accept=".json,application/json"></label><button type="button" class="lnk" id="reset" data-t="d.reset"></button></div>
+  </header>
+  <div class="deskbody">
+    <aside><div class="mini" id="mini"></div><ul class="legend" id="legend"></ul><p class="local" data-t="d.local"></p></aside>
+    <div class="work"><div class="tabs" role="tablist" id="tabs"></div><div id="panel" role="tabpanel" tabindex="-1"></div></div>
+  </div>
+</div>
+
+<section class="about" id="about"><h2 data-t="ab.h"></h2><div><p data-t="ab.p1"></p><p data-t="ab.p2"></p><ul id="limits"></ul><p class="small" data-t="ab.type"></p></div></section>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<div class="sheet" id="sheet"></div>
+</body>
+</html>

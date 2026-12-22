@@ -1,0 +1,13 @@
+{
+  "name": "hitohari",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An evidence desk for ISO/IEC 27001 that runs entirely in the browser",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "start": "node scripts/serve.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
